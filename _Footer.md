@@ -1,0 +1,1 @@
+По всем вопросам сотрудничества и разработки под данный проект пишите либо в [issues](https://github.com/RTUITLab/ITTV/issues), либо в [сообщения сообщества RTUITLab](https://vk.com/im?media=&sel=-171158291).
